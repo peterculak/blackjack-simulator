@@ -1,0 +1,34 @@
+{
+  "name": "blackjack-simulator",
+  "version": "1.0.0",
+  "description": "TypeScript blackjack simulator for strategy testing and analysis",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node src/index.ts",
+    "test": "echo \"Tests coming soon\" && exit 0",
+    "strategy:basic": "ts-node src/index.ts --strategy basic --hands 100000 --bankroll 50000 --bet 10",
+    "strategy:counting": "ts-node src/index.ts --strategy counting --hands 100000 --bankroll 100000 --bet 10 --spread 12",
+    "strategy:kelly": "ts-node src/index.ts --strategy kelly --hands 100000 --bankroll 100000 --bet 10 --kelly-fraction 0.5",
+    "strategy:wonging": "ts-node src/index.ts --strategy wonging --hands 100000 --bankroll 100000 --bet 10",
+    "strategy:conservative": "ts-node src/index.ts --strategy conservative --hands 100000 --bankroll 50000 --bet 10",
+    "strategy:stand15": "ts-node src/index.ts --strategy stand15 --hands 100000 --bankroll 50000 --bet 10",
+    "strategy:stand16": "ts-node src/index.ts --strategy stand16 --hands 100000 --bankroll 50000 --bet 10",
+    "strategy:stand17": "ts-node src/index.ts --strategy stand17 --hands 100000 --bankroll 50000 --bet 10",
+    "strategy:enhanced-stand16": "ts-node src/index.ts --strategy enhanced-stand16 --hands 100000 --bankroll 50000 --bet 10"
+  },
+  "keywords": [
+    "blackjack",
+    "simulator",
+    "card-counting",
+    "strategy"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0"
+  }
+}
